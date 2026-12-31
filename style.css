@@ -151,3 +151,8 @@ h3{margin:0 0 6px;font-size:18px}
 .toc{columns:2;column-gap:34px;margin:0;padding-right:20px;color:#33405c;font-size:15px}
 .toc li{margin:0 0 8px;break-inside:avoid}
 @media(max-width:640px){.toc{columns:1}}
+/* --- reading page --- */
+.read{max-width:740px;margin:0 auto;background:#fffdf9;border:1px solid var(--line);border-radius:20px;padding:36px 32px;box-shadow:var(--shadow)}
+.read p{margin:0 0 18px;font-size:18.5px;line-height:2.05;color:#232838}
+.read p:last-child{margin-bottom:0}
+@media(max-width:640px){.read{padding:22px 18px;border-radius:16px}.read p{font-size:17.5px;line-height:1.95;margin-bottom:15px}}
